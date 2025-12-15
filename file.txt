@@ -1,1 +1,2 @@
 Tghis is my 1st Git assignment
+Hotfix: Critical issue fixed
